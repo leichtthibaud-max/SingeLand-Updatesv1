@@ -1,26 +1,28 @@
 {
-  "version": "3.3.21",
-  "downloadUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/v3.3.21/SingeLand.zip",
-  "sha256": "8c55e0b8d1d5a3a199ce775af191eab39f151662bbdc43522b3ca86f8c7c0544",
-  "size": 1443477054,
+  "version": "3.3.33",
+  "downloadUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/v3.3.33/SingeLand.zip",
+  "size": 1514140756,
+  "sha256": "dcf5e8928e4df2a320dc77ffb321066546c466be27b1c3b27324b586afd047bb",
   "gameExe": "SingeLand.exe",
-  "notes": "# Chapitres 5 et 6 disponibles\n\nSingeLand 3.3.21 poursuit Le Grand Dérèglement.\n\n- Chapitre 5 : enquête dans le village western, saloon et affrontement contre la milice.\n- Chapitre 6 : trajet en bateau, port des Brisants, assaut du phare, combat contre le Veilleur et salle de transmission.\n- Nouveaux dialogues, voix et récits de transition.\n- Port, littoral, paysages, rivières et sols des biomes retravaillés.\n- Reprise des deux derniers checkpoints depuis le menu pause.\n\nLes chapitres se débloquent au fil de l'histoire. Les voix IA restent provisoires, en attendant le doublage.\nLes sauvegardes existantes sont conservées. Merci pour votre bienveillance et vos retours.\n\nWindows et Android sont disponibles en téléchargement direct. La disponibilité Google Play dépend de la validation de la release par Google.\n",
+  "notes": "# SingeLand 3.3.33 sur Windows\n\nSur la terrasse du café, regardez Chauve suivre Basile des yeux avant de reprendre sa tasse. Descendez ensuite vers les quais. Les couleurs, les plantes et les matériaux changent à mesure que vous quittez la ville.\n\n- Les devantures, les toits et les places donnent à chaque quartier son caractère.\n- Les sentiers se mêlent à l’herbe, les pontons portent les traces du sel et les reliefs enneigés se détachent dans la brume.\n- Les singes respirent, clignent des yeux et accompagnent leurs répliques de gestes. Les transitions entre la marche, la course et l’arrêt sont plus souples.\n- À l’aérodrome, la route rejoint le parking sans passer sous la dalle. Au réservoir, la borne en bois a quitté la voie de droite.\n- Au phare, le journal de transmission se lit sur une fiche séparée de l’écran de la console.\n- Depuis l’accueil, le bouton doré « Soutenir SingeLand » ouvre les informations sur la cagnotte. Le soutien reste facultatif et ne procure aucun avantage en jeu.\n\nLes six chapitres se débloquent toujours au fil de l’histoire. Vous pouvez reprendre votre sauvegarde et retrouver vos deux derniers points de contrôle dans le menu pause.\n\nSingeLand est un jeu indépendant fait par passion. Les voix de synthèse sont provisoires, en attendant le doublage par des comédiens. Merci pour votre bienveillance et vos retours.\n",
   "channel": "stable",
   "publicBuild": true,
   "distribution": "production",
   "qaVerified": false,
-  "sourceHead": "a175ce4565313096b2f9c5e0d0dc9051e10b77c2",
-  "sourceSnapshotSha256": "2756a361441f2c3084d8b757ff296d07fbb3273b307efe4f961f2aae01fd1c8f",
+  "sourceHead": "27d3311237e2d22b882e2bf582a310f9dd9ceb34",
+  "sourceSnapshotSha256": "cc4bd59077faebc866c4ff5a679abf38ab46023090f3a16c181439e3a4b09740",
+  "baseVersion": "3.3.21",
+  "baseSourceHead": "a175ce4565313096b2f9c5e0d0dc9051e10b77c2",
   "rollback": {
-    "version": "3.3.20",
-    "downloadUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/v3.3.20/SingeLand.zip",
-    "sha256": "c2ac5e955e9fedad3bf55e1caa7579e52189e0b72d355b892d859855bf0bb682",
-    "size": 1257637460
+    "version": "3.3.21",
+    "downloadUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/v3.3.21/SingeLand.zip",
+    "sha256": "8c55e0b8d1d5a3a199ce775af191eab39f151662bbdc43522b3ca86f8c7c0544",
+    "size": 1443477054
   },
   "delta": {
-    "catalogUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/v3.3.21/catalog-3.3.20-to-3.3.21.json",
-    "signatureUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/v3.3.21/catalog-3.3.20-to-3.3.21.json.sig",
-    "catalogSha256": "bd47a653bc729c5492ff72541656ed1655e41ba11d590d47754380914e0cc885",
-    "catalogBytes": 64889
+    "catalogUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/launcher-delta-3.3.21-to-3.3.33/catalog-3.3.21-to-3.3.33.json",
+    "signatureUrl": "https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/download/launcher-delta-3.3.21-to-3.3.33/catalog-3.3.21-to-3.3.33.json.sig",
+    "catalogSha256": "cdb01840a52521d39a24a9480d24cf2ef61573b8dafb3ccf16ab89e8075f88bb",
+    "catalogBytes": 64452
   }
 }
