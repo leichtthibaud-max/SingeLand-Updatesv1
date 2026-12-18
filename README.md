@@ -24,7 +24,10 @@ Utilisez votre launcher habituel pour recevoir la version de production, ou cons
 - [Actualités communes](SingeLand-Actualites.json)
 - [Confidentialité](PRIVACY.md)
 
+## Nouveautés sur Windows
 
-## Nouveautés 3.3.21
+La [version 3.3.33](https://github.com/leichtthibaud-max/SingeLand-Updatesv1/releases/tag/v3.3.33) donne une nouvelle allure à l’île. Sur la place du café, Chauve suit son interlocuteur du regard et porte la tasse à ses lèvres. Des façades du centre-ville aux abords du phare, les matériaux et la végétation varient avec le paysage.
 
-Les chapitres 5 et 6 sont disponibles : village western, port des Brisants et phare. Les chapitres se débloquent au fil de l’histoire.
+Vous pouvez retrouver votre partie dans les six chapitres existants. Le bouton doré « Soutenir SingeLand » est visible à l’accueil. Les contributions sont facultatives et ne donnent aucun avantage en jeu.
+
+Cette mise à jour concerne la version Windows distribuée ici et via le launcher. Android reste en version 3.3.21 et macOS en version 3.3.20.

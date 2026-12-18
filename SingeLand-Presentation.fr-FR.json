@@ -11,8 +11,8 @@
   "news": {
     "items": [
       {
-        "title": "Chapitres 5 et 6 disponibles",
-        "message": "Les chapitres 5 et 6 de SingeLand sont disponibles sur Windows. Reprenez l’aventure : village western, port des Brisants et phare. Consultez le canal Android pour sa disponibilité Google Play.",
+        "title": "L’île en couleurs",
+        "message": "Sur Windows, retrouvez Basile à la terrasse du café et découvrez les nouveaux décors de SingeLand. Les six chapitres et votre progression sont conservés.",
         "prominent": true
       },
       {
@@ -29,16 +29,21 @@
   },
   "publication": {
     "directDownloads": "PUBLISHED",
-    "directDownloadsVersion": "3.3.21",
-    "googlePlay": "SUBMITTED_FOR_REVIEW",
-    "googlePlayVersionLastConfirmed": "3.3.20",
-    "googlePlayStatusAsOf": "2026-11-16T22:51:42.008583+00:00",
-    "googlePlayStatusEvidence": "Console Google Play : Modifications en cours d’examen ; Production 3.3.21 — Chapitres 5 et 6 ; déploiement complet100% ; vérifications rapides en cours. Publication gérée désactivée. Version publique précédente3.3.20.",
+    "directDownloadsVersion": "3.3.33",
+    "googlePlay": "PUBLISHED",
+    "googlePlayVersionLastConfirmed": "3.3.21",
+    "googlePlayStatusAsOf": "2026-12-18",
+    "googlePlayStatusEvidence": "Production 3.3.21 vérifiée dans la console Google Play.",
     "launcherNews": "PUBLISHED_GITHUB",
-    "mac": "BLOCKED_MODULE_AND_SIGNING_NOT_UPDATED",
+    "mac": "UNCHANGED",
     "microsoftStore": "NOT_UPDATED_BY_THIS_DELIVERY",
     "googlePlaySubmittedVersion": "3.3.21",
-    "googlePlaySubmittedVersionCode": 3321
+    "googlePlaySubmittedVersionCode": 3321,
+    "windows": "PUBLISHED",
+    "windowsVersion": "3.3.33",
+    "androidDirect": "PUBLISHED",
+    "androidDirectVersion": "3.3.21",
+    "macVersion": "3.3.20"
   },
   "assets": {
     "featureGraphic": "illustrations/feature-graphic-1024x500.png",
